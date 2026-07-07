@@ -436,7 +436,7 @@ Thresholds: tune in `governance/promotion-pipeline.md` + `capability-profile.yam
   [survey](https://arxiv.org/pdf/2605.06716),
   ["Language Models Need Sleep"](https://arxiv.org/html/2606.03979),
   [fragility of continuous memory updates](https://arxiv.org/pdf/2605.12978)
-- Original generation prompt: `agentos-spec-prompt-v2.md`
+
 
 ---
 *Memento · AgentOS v1.0 — plain files, one vault, any agent.
